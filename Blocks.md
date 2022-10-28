@@ -68,3 +68,5 @@ Empty frame for logic block:
 
 All blocks are kept in ```int m_figures[7][4];```
 
+If you want to expanding frame use this pattern(for 3):
+![expand_empty_frame](https://user-images.githubusercontent.com/28188300/198534711-ba8d15df-5860-4ba5-9cec-6cc59a85c51d.png)
